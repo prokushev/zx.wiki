@@ -3,7 +3,8 @@
 === Entry points ===
 
 {|
-| DOS_INITIALISE          EQU     0100H 
+| DOS_INITIALISE
+| 0100H 
 -
 | DOS_VERSION             EQU     0103H 
 -
