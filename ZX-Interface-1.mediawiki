@@ -1,3 +1,5 @@
+== Hook codes ==
+
 {|
 | 1BH
 | Accepts a character from the keyboard.
