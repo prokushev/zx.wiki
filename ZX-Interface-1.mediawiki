@@ -2,75 +2,107 @@
 === Hook codes (RST 8) ===
 
 {|
+| CONS-IN
 | 1BH
 | Accepts a character from the keyboard.
 |-
+| CONS-OUT
 | 1CH
 | A character is output to stream 2, which is normally the upper part of the screen.
 |-
+| BCHAN-IN
 | 1DH
 | Accepts a byte of data from the RS—232 link.
 |-
+| BCHAN-OUT
 | 1EH
 | Sends a byte of data to the RS—232 link.
 |-
+| PRT-OUT
 | 1FH
 | A character is output to stream 3, which is normally the ZX printer.
 |-
+| KBD-TEST
 | 20H
 | Tests for keypress.
 |-
+| SEL-DRIVE
 | 21H
 | Select drive. Can be used to turn any drive on, or all drives off.
 |-
+| OP-TEMP-M
 | 22H
 | Open channel. Allows the user to create a microdrive channel.
 |-
+| CLOSE-M2
 | 23H
 | Close channel. The Microdrive channel is reclaimed.
 |-
+| ERASE
 | 24H
 | Delete file. Used to erase a named file from a Microdrive channel.
 |-
+| READ-SEQ
 | 25H
 | Read sequential. Allows the user to fetch the 'next' record of a named file.
 |-
+| WR-RECD
 | 26H
 | Write record. Writes a new record onto the next free sector of a microdrive cartridge.
 |-
+| RD-RANDOM
 | 27H
 | Read random. Similar to 'read sequential', except that the record read need not be the next one in the file.
 |-
+| RD-SECTOR
 | 28H
 | Reads a record from a specified sector of tape.
 |-
+| RD-NEXT
 | 29H
 | Reads the record from the next sector of tape that passes under the read head of the Microdrive.
 |-
+| WR-SECTOR
 | 2AH
 | Writes a record to a specified sector of tape.
 |-
+| SET-T-MCH
 | 2BH
 | Due to a programming error, this has the same effect as 'create channel' in the first issue ROM. This should be corrected in later issues.
 |-
+| DEL-M-BUF
 | 2CH
 | Reclaims the memory used by a Microdrive channel.
 |-
+| OP-TEMP-N
 | 2DH
 | Opens a network channel.
 |-
+| CLOSE-NET
 | 2EH
 | Closes a network channel.
 |-
+| GET-PACK
 | 2FH
 | Fetches a 'packet' of information from a network channel.
 |-
+| SEND-PACK
 | 30H
 | Sends a packet over a network channel.
 |-
+| HOOK-31
 | 31H
 | Creates the new system variables used by the Interface 1. This happens when the system is powered up, and when NEW is typed, but it also can be done manually.
 |-
+| HOOK-32
 | 32H
 | This routine is different from the other hook codes in that it can be used to call any routine in the shadow     ROM. The shadow ROM is paged in, the routine whose address is held in the system variable HD-11 (held at address    5CEDH) is called, and the main ROM is paged back in.
+|-
+| GET-DESC
+| 33H
+| ?
+|-
+| OP-B-CHAN
+| 34H
+| ?
 |}
