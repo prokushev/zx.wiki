@@ -3,7 +3,7 @@
 === Entry points ===
 
 {|
-| DOS_INITIALISE
+| [[DOS_INITIALISE]]
 | 0100H 
 |-
 | DOS_VERSION
