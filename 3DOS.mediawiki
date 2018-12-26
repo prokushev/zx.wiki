@@ -5,24 +5,33 @@
 {|
 | DOS_INITIALISE
 | 0100H 
+|-
+| DOS_VERSION
+| 0103H 
 -
-| DOS_VERSION             EQU     0103H 
+| DOS_OPEN
+| 0106H 
 -
-| DOS_OPEN                EQU     0106H 
+| DOS_CLOSE
+| 0109H 
 -
-| DOS_CLOSE               EQU     0109H 
+| DOS_ABANDON
+| 010CH 
 -
-| DOS_ABANDON             EQU     010CH 
+| DOS_REF_HEAD
+| 010FH 
 -
-| DOS_REF_HEAD            EQU     010FH 
+| DOS_READ
+| 0112H 
 -
-| DOS_READ                EQU     0112H 
+| DOS_WRITE
+| 0115H 
 -
-| DOS_WRITE               EQU     0115H 
+| DOS_BYTE_READ
+| 0118H 
 -
-| DOS_BYTE_READ           EQU     0118H 
--
-| DOS_BYTE_WRITE          EQU     011BH 
+| DOS_BYTE_WRITE
+| 011BH 
 -
 | DOS_CATALOG             EQU     011EH 
 -
