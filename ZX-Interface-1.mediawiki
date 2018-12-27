@@ -107,15 +107,35 @@
 | ?
 |}
 
+=== Switch to interface 1 ROM ===
+
+0008H (Call hook code)
+
+1708H
+
 === Backswitch to main ROM ===
 
-700H
+0700H
 
 === System variables ===
 
 === I/O Ports ===
 
-RS232/Network: ---- ---- ---1 0---
+RS232/Network: Port 0xf7 (---- ---- ---1 0---)
+
+If the microdrive is not being used, the COMMS DATA output selects the function of bit 0 of OUT-Port 0xf7:
+
+           Bit      7    6   5   4   3   2   1       0
+                +------------------------------------------+
+            READ|txdata|   |   |   |   |   |   |    net    |
+                |      |   |   |   |   |   |   |   input   |
+                |------+---+---+---+---+---+---+-----------|
+           WRITE|      |   |   |   |   |   |   |net output/|
+                |      |   |   |   |   |   |   |   rxdata  |
+                +------------------------------------------+
+
+TXDATA and RXDATA are the input and output of the RS232 port. COMMS DATA determines whether bit 0 of 0xf7 is output for the RS232 or the network.
+
 
 Control: Port 0xef (---- ---- ---0 1---)
 
@@ -132,5 +152,6 @@ Bits DTR and CTS are used by the RS232 interface. The WAIT bit is used by the Ne
 
 
 
-Microdrive ---- ---- ---0 0---
+Microdrive: Port 0xe7 (---- ---- ---0 0---)
 
+I/O Port 0xe7 is used to send or receive data to and from the microdrive. Accessing this port will halt the Z80 until the Interface I has collected 8 bits from the microdrive head; therefore, it the microdrive motor isn't running, or there is no formatted cartridge in the microdrive, the Spectrum hangs. This is the famous 'IN 0 crash'.
