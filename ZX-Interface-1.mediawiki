@@ -117,7 +117,20 @@
 
 RS232/Network: ---- ---- ---1 0---
 
-Control: ---- ---- ---0 1---
+Control: Port 0xef (---- ---- ---0 1---)
+
+Bits DTR and CTS are used by the RS232 interface. The WAIT bit is used by the Network to synchronise, GAP, SYNC, WR_PROT, ERASE, R/W, COMMS CLK and COMMS DATA are used by the microdrive system.
+
+           Bit    7   6    5    4    3    2    1     0
+                +---------------------------------------+
+            READ|   |   |    |busy| dtr |gap| sync|write|
+                |   |   |    |    |     |   |     |prot.|
+                |---+---+----+----+-----+---+-----+-----|
+           WRITE|   |   |wait| cts|erase|r/w|comms|comms|
+                |   |   |    |    |     |   | clk | data|
+                +---------------------------------------+
+
+
 
 Microdrive ---- ---- ---0 0---
 
