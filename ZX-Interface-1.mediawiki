@@ -100,11 +100,11 @@
 |-
 | GET-DESC
 | 33H
-| ?
+| Fetch record descriptior
 |-
 | OP-B-CHAN
 | 34H
-| ?
+| Open B channel
 |}
 
 === Switch to interface 1 ROM ===
