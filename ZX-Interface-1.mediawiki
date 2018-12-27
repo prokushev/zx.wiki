@@ -114,3 +114,10 @@
 === System variables ===
 
 === I/O Ports ===
+
+RS232/Network: ---- ---- ---1 0---
+
+Control: ---- ---- ---0 1---
+
+Microdrive ---- ---- ---0 0---
+
