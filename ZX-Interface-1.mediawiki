@@ -154,4 +154,4 @@ Bits DTR and CTS are used by the RS232 interface. The WAIT bit is used by the Ne
 
 Microdrive: Port 0xe7 (---- ---- ---0 0---)
 
-I/O Port 0xe7 is used to send or receive data to and from the microdrive. Accessing this port will halt the Z80 until the Interface I has collected 8 bits from the microdrive head; therefore, it the microdrive motor isn't running, or there is no formatted cartridge in the microdrive, the Spectrum hangs. This is the famous 'IN 0 crash'.
+I/O Port 0xe7 is used to send or receive data to and from the microdrive. Accessing this port will halt the Z80 until the Interface I has collected 8 bits from the microdrive head; therefore, if the microdrive motor isn't running, or there is no formatted cartridge in the microdrive, the Spectrum hangs. This is the famous 'IN 0 crash'.
