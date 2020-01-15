@@ -81,7 +81,7 @@
 | [[DOS_SET_MESSAGE]]
 | 014EH
 |-
-| DOS_REF_XDPB
+| [[DOS_REF_XDPB]]
 | 0151H 
 |-
 | DOS_MAP_B
