@@ -45,7 +45,7 @@
 | [[DOS_BOOT]]
 | 012AH 
 |-
-| DOS_SET_DRIVE
+| [[DOS_SET_DRIVE]]
 | 012DH 
 |-
 | DOS_SET_USER
