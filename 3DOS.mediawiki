@@ -132,7 +132,7 @@
 | [[DD_EQUIPMENT]]
 | 0181H 
 |-
-| DD_ENCODE
+| [[DD_ENCODE]]
 | 0184H 
 |-
 | DD_L_XDPB
