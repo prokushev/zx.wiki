@@ -6,7 +6,7 @@
 | [[DOS_INITIALISE]]
 | 0100H 
 |-
-| DOS_VERSION
+| [[DOS_VERSION]]
 | 0103H 
 |-
 | DOS_OPEN
