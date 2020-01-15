@@ -108,7 +108,7 @@
 | [[DD_CHECK_SECTOR]]
 | 0169H 
 |-
-| DD_FORMAT
+| [[DD_FORMAT]]
 | 016CH 
 |-
 | DD_READ_ID
