@@ -150,7 +150,7 @@
 | [[DD_L_WRITE]]
 | 0193H 
 |-
-| DD_L_ON_MOTOR
+| [[DD_L_ON_MOTOR]]
 | 0196H 
 |-
 | DD_L_T_OFF_MOTOR
