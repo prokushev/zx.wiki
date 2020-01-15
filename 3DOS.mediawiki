@@ -42,7 +42,7 @@
 | [[DOS_RENAME]]
 | 0127H 
 |-
-| DOS_BOOT
+| [[DOS_BOOT]]
 | 012AH 
 |-
 | DOS_SET_DRIVE
