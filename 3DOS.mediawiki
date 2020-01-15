@@ -90,7 +90,7 @@
 | [[DD_INTERFACE]]
 | 0157H 
 |-
-| DD_INIT
+| [[DD_INIT]]
 | 015AH 
 |-
 | DD_SETUP
