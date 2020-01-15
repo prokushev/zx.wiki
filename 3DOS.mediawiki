@@ -18,7 +18,7 @@
 | [[DOS_ABANDON]]
 | 010CH 
 |-
-| DOS_REF_HEAD
+| [[DOS_REF_HEAD]]
 | 010FH 
 |-
 | DOS_READ
