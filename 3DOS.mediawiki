@@ -84,7 +84,7 @@
 | [[DOS_REF_XDPB]]
 | 0151H 
 |-
-| DOS_MAP_B
+| [[DOS_MAP_B]]
 | 0154H 
 |-
 | DD_INTERFACE
