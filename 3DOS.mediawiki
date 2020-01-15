@@ -141,7 +141,7 @@
 | [[DD_L_DPB]]
 | 018AH 
 |-
-| DD_L_SEEK
+| [[DD_L_SEEK]]
 | 018DH 
 |-
 | DD_L_READ
