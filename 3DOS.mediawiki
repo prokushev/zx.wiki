@@ -117,7 +117,7 @@
 | [[DD_TEST_UNSUITABLE]]
 | 0172H 
 |-
-| DD_LOGIN
+| [[DD_LOGIN]]
 | 0175H 
 |-
 | DD_SEL_FORMAT
