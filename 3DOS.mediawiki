@@ -33,7 +33,7 @@
 | [[DOS_BYTE_WRITE]]
 | 011BH 
 |-
-| DOS_CATALOG
+| [[DOS_CATALOG]]
 | 011EH 
 |-
 | DOS_FREE_SPACE
