@@ -120,7 +120,7 @@
 | [[DD_LOGIN]]
 | 0175H 
 |-
-| DD_SEL_FORMAT
+| [[DD_SEL_FORMAT]]
 | 0178H 
 |-
 | DD_ASK_1
