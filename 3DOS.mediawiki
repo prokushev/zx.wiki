@@ -39,7 +39,7 @@
 | [[DOS_FREE_SPACE]]
 | 0121H 
 |-
-| DOS_RENAME
+| [[DOS_RENAME]]
 | 0127H 
 |-
 | DOS_BOOT
