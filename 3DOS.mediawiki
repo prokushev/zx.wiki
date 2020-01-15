@@ -135,7 +135,7 @@
 | [[DD_ENCODE]]
 | 0184H 
 |-
-| DD_L_XDPB
+| [[DD_L_XDPB]]
 | 0187H 
 |-
 | DD_L_DPB
