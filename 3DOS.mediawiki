@@ -147,7 +147,7 @@
 | [[DD_L_READ]]
 | 0190H 
 |-
-| DD_L_WRITE
+| [[DD_L_WRITE]]
 | 0193H 
 |-
 | DD_L_ON_MOTOR
