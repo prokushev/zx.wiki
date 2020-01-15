@@ -144,7 +144,7 @@
 | [[DD_L_SEEK]]
 | 018DH 
 |-
-| DD_L_READ
+| [[DD_L_READ]]
 | 0190H 
 |-
 | DD_L_WRITE
