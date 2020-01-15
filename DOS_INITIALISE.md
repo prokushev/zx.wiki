@@ -1,5 +1,6 @@
-DOS INITIALISE
-0100h (256)
+# DOS INITIALISE
+
+## Description
 
 Initialise +3DOS.
 Initialise disk drivers.
@@ -11,10 +12,17 @@ Default user 0.
 Retry count 15.
 Error messages disabled.
 
-ENTRY CONDITIONS
+## CALLING CONVENTION
+
+[[doscall]]
+
+## ENTRY POINT
+0100h (256)
+
+## ENTRY CONDITIONS
 	None
 
-EXIT CONDITIONS
+## EXIT CONDITIONS
 	If OK:
 		Carry true
 		A corrupt
