@@ -30,7 +30,7 @@
 | [[DOS_BYTE_READ]]
 | 0118H 
 |-
-| DOS_BYTE_WRITE
+| [[DOS_BYTE_WRITE]]
 | 011BH 
 |-
 | DOS_CATALOG
