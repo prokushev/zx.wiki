@@ -87,7 +87,7 @@
 | [[DOS_MAP_B]]
 | 0154H 
 |-
-| DD_INTERFACE
+| [[DD_INTERFACE]]
 | 0157H 
 |-
 | DD_INIT
