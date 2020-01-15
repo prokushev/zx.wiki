@@ -156,7 +156,7 @@
 | [[DD_L_T_OFF_MOTOR]]
 | 0199H 
 |-
-| DD_L_OFF_MOTOR
+| [[DD_L_OFF_MOTOR]]
 | 019CH 
 |}
 === System variables ===
