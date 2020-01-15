@@ -1,0 +1,14 @@
+# DOS VERSION
+0103h (259)
+
+Get the DOS issue and version numbers.
+
+## ENTRY CONDITIONS
+	None
+
+## EXIT CONDITIONS
+		D=Issue
+		E=Version (within issue)
+	Always:
+		AF BC HL IX corrupt
+		All other registers preserved
