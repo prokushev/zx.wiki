@@ -3,9 +3,14 @@
 === Entry points ===
 
 {|
-| [[DOS_INITIALISE]]
+| [[IDE_VERSION]]
 | 0???H 
 |-
-| [[DOS_INITIALISE]]
+| [[IDE_DRIVE]]
 | 0???H 
 |}
+   
+    IDE_SNAPLOAD
+    IDE_ACCESS_DATA
+    IDE_IDENTIFY
+    IDE_PARTITIONS 
