@@ -12,7 +12,7 @@
 | [[DOS_OPEN]]
 | 0106H 
 |-
-| DOS_CLOSE
+| [[DOS_CLOSE]]
 | 0109H 
 |-
 | DOS_ABANDON
