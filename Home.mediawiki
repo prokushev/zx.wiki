@@ -1,4 +1,5 @@
 == API ==
 
 * [[3DOS|+3DOS]]
+* [[IDEDOS]]
 * [[ZX Interface 1]]
