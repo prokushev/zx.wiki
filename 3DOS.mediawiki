@@ -111,7 +111,7 @@
 | [[DD_FORMAT]]
 | 016CH 
 |-
-| DD_READ_ID
+| [[DD_READ_ID]]
 | 016FH 
 |-
 | DD_TEST_UNSUITABLE
