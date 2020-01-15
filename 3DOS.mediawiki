@@ -66,7 +66,7 @@
 | [[DOS_SET_1346]]
 | 013FH 
 |-
-| DOS_FLUSH
+| [[DOS_FLUSH]]
 | 0142H 
 |-
 | DOS_SET_ACCESS
