@@ -60,7 +60,7 @@
 | [[DOS_GET_EOF]]
 | 0139H 
 |-
-| DOS_GET_1346
+| [[DOS_GET_1346]]
 | 013CH 
 |-
 | DOS_SET_1346
