@@ -36,7 +36,7 @@
 | [[DOS_CATALOG]]
 | 011EH 
 |-
-| DOS_FREE_SPACE
+| [[DOS_FREE_SPACE]]
 | 0121H 
 |-
 | DOS_RENAME
