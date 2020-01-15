@@ -1,0 +1,11 @@
+== IDEDOS ==
+
+=== Entry points ===
+
+{|
+| [[DOS_INITIALISE]]
+| 0???H 
+|-
+| [[DOS_INITIALISE]]
+| 0???H 
+|}
