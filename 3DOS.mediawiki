@@ -57,7 +57,7 @@
 | [[DOS_SET_POSITION]]
 | 0136H 
 |-
-| DOS_GET_EOF
+| [[DOS_GET_EOF]]
 | 0139H 
 |-
 | DOS_GET_1346
