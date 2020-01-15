@@ -93,7 +93,7 @@
 | [[DD_INIT]]
 | 015AH 
 |-
-| DD_SETUP
+| [[DD_SETUP]]
 | 015DH 
 |-
 | DD_SET_RETRY
