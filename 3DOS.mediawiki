@@ -9,7 +9,7 @@
 | [[DOS_VERSION]]
 | 0103H 
 |-
-| DOS_OPEN
+| [[DOS_OPEN]]
 | 0106H 
 |-
 | DOS_CLOSE
