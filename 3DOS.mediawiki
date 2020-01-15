@@ -48,7 +48,7 @@
 | [[DOS_SET_DRIVE]]
 | 012DH 
 |-
-| DOS_SET_USER
+| [[DOS_SET_USER]]
 | 0130H 
 |-
 | DOS_GET_POSITION
