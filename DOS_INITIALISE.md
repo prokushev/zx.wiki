@@ -12,17 +12,17 @@ Default user 0.
 Retry count 15.
 Error messages disabled.
 
-## CALLING CONVENTION
+## Calling convention
 
 [[doscall]]
 
-## ENTRY POINT
+## Entry point
 0100h (256)
 
-## ENTRY CONDITIONS
+## Entry conditions
 	None
 
-## EXIT CONDITIONS
+## Exit conditions
 	If OK:
 		Carry true
 		A corrupt
