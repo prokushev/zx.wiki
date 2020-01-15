@@ -21,7 +21,7 @@
 | [[DOS_REF_HEAD]]
 | 010FH 
 |-
-| DOS_READ
+| [[DOS_READ]]
 | 0112H 
 |-
 | DOS_WRITE
