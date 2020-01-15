@@ -138,7 +138,7 @@
 | [[DD_L_XDPB]]
 | 0187H 
 |-
-| DD_L_DPB
+| [[DD_L_DPB]]
 | 018AH 
 |-
 | DD_L_SEEK
