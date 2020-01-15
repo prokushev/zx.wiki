@@ -15,7 +15,7 @@
 | [[DOS_CLOSE]]
 | 0109H 
 |-
-| DOS_ABANDON
+| [[DOS_ABANDON]]
 | 010CH 
 |-
 | DOS_REF_HEAD
