@@ -24,7 +24,7 @@
 | [[DOS_READ]]
 | 0112H 
 |-
-| DOS_WRITE
+| [[DOS_WRITE]]
 | 0115H 
 |-
 | DOS_BYTE_READ
