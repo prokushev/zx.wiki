@@ -29,6 +29,6 @@ Error messages disabled.
 	Otherwise:
 		Carry false
 		A=Error code
-	Always:
-		BC DE HL IX corrupt
-		All other registers preserved
+	Register status on return:
+		......../.. same
+		AFBCDEHL/IX different
