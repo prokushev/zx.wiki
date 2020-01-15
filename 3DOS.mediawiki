@@ -126,7 +126,7 @@
 | [[DD_ASK_1]]
 | 017BH 
 |-
-| DD_DRIVE_STATUS
+| [[DD_DRIVE_STATUS]]
 | 017EH 
 |-
 | DD_EQUIPMENT
