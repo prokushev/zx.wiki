@@ -3,11 +3,11 @@
 The ports used:
 
 * Port [[1FFDh]] - Floppy Motor On/Off Flipflop
-* Port [[????h]] - FDC 765 Main Status Register (read only)
-* Port [[????h]] - FDC 765 Data Register (read/write)
+* Port [[2FFDh]] - FDC 765 Main Status Register (read only)
+* Port [[3FFDh]] - FDC 765 Data Register (read/write)
 
 == Accessing the FDC 765 ==
-The Data Register (Port [[????h]]) is used to write Commands and Parameters, to read/write data bytes, and to receive result bytes. These three operations are called Command-, Execution-, and Result-Phase. The Main Status Register signalizes when the FDC is ready to send/receive the next byte through the Data Register.
+The Data Register (Port [[3FFDh]]) is used to write Commands and Parameters, to read/write data bytes, and to receive result bytes. These three operations are called Command-, Execution-, and Result-Phase. The Main Status Register signalizes when the FDC is ready to send/receive the next byte through the Data Register.
 
 a. Command Phase
 
@@ -72,9 +72,9 @@ Senseint: Set's IC if unsuccesful (no int has occured) (until IC=0)
 
 == FDC Status Registers ==
 
-The Main Status register can be always read through Port FB7E. The other four Status Registers cannot be read directly, instead they are returned through the data register as result bytes in response to specific commands.
+The Main Status register can be always read through Port [[2FFDh]]. The other four Status Registers cannot be read directly, instead they are returned through the data register as result bytes in response to specific commands.
 
-Main Status Register (Port FB7E)
+Main Status Register (Port [[2FFDh]])
 
   b0..3  DB  FDD0..3 Busy (seek/recalib active, until succesful sense intstat)
   b4     CB  FDC Busy (still in command-, execution- or result-phase)
