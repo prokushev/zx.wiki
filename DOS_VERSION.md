@@ -12,3 +12,8 @@ Get the DOS issue and version numbers.
 	Always:
 		AF BC HL IX corrupt
 		All other registers preserved
+
+| A | F | B | C | D | E | H | L | A' | F' | B' | C' | D' | E' | H' | L' | IXH | IXL | IYH | IYL | |
+| - | - | - | - | - | - | - | - | -- | -- | -- | -- | -- | -- | -- | -- | --- | --- | --- | --- | --- |
+|   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |     |     |     |     | Changes |
+|   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |     |     |     |     | Same    |
