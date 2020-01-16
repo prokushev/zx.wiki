@@ -8,9 +8,43 @@
 |-
 | [[IDE_DRIVE]]
 | 0???H 
+|-
+| [[IDE_SNAPLOAD]]
+| 0???H 
+|-
+| [[IDE_ACCESS_DATA]]
+| 0???H 
+|-
+| [[IDE_IDENTIFY]]
+| 0???H 
+|-
+| [[IDE_PARTITIONS]]
+| 0???H 
+|-
+| [[IDE_SWAP_OPEN]]
+| 0???H 
+|-
+| [[IDE_SWAP_CLOSE]]
+| 0???H 
+|-
+| [[IDE_SWAP_OUT]]
+| 0???H 
+|-
+| [[IDE_SWAP_IN]]
+| 0???H 
+|-
+| [[IDE_SWAP_EX]]
+| 0???H 
+|-
+| [[IDE_SWAP_POS]]
+| 0???H 
+|-
+| [[IDE_SWAP_MOVE]]
+| 0???H 
+|-
+| [[IDE_SWAP_RESIZE]]
+| 0???H 
+|-
+| [[]]
+| 0???H 
 |}
-   
-    IDE_SNAPLOAD
-    IDE_ACCESS_DATA
-    IDE_IDENTIFY
-    IDE_PARTITIONS 
