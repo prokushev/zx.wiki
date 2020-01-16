@@ -45,6 +45,78 @@
 | [[IDE_SWAP_RESIZE]]
 | 0???H 
 |-
+| [[IDE_PARTITION_NEW]]
+| 0???H 
+|-
+| [[IDE_PARTITION_INIT]]
+| 0???H 
+|-
+| [[IDE_PARTITION_READ]]
+| 0???H 
+|-
+| [[IDE_PARTITION_WRITE]]
+| 0???H 
+|-
+| [[IDE_PARTITION_WINFO]]
+| 0???H 
+|-
+| [[IDE_PARTITION_GETINFO]]
+| 0???H 
+|-
+| [[IDE_PARTITION_SETINFO]]
+| 0???H 
+|-
+| [[IDE_PARTITION_FIND]]
+| 0???H 
+|-
+| [[IDE_PARTITION_OPEN]]
+| 0???H 
+|-
+| [[IDE_PARTITION_CLOSE]]
+| 0???H 
+|-
+| [[IDE_SECTOR_READ]]
+| 0???H 
+|-
+| [[IDE_SECTOR_WRITE]]
+| 0???H 
+|-
+| [[IDE_PARTITION_FIND]]
+| 0???H 
+|-
+| [[IDE_PARTITION_ERASE]]
+| 0???H 
+|-
+| [[IDE_PARTITION_RENAME]]
+| 0???H 
+|-
+| [[IDE_FORMAT]]
+| 0???H 
+|-
+| [[IDE_DOS_MAP]]
+| 0???H 
+|-
+| [[IDE_DOS_UNMAP]]
+| 0???H 
+|-
+| [[IDE_DOS_MAPPING]]
+| 0???H 
+|-
+| [[IDE_DOS_UNPERMANENT]]
+| 0???H 
+|-
+| [[]]
+| 0???H 
+|-
+| [[]]
+| 0???H 
+|-
 | [[]]
 | 0???H 
 |}
+
+
+    
+    
+    
+     
