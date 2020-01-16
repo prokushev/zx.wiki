@@ -105,18 +105,24 @@
 | [[IDE_DOS_UNPERMANENT]]
 | 0???H 
 |-
-| [[]]
+| [[IDE_STREAM_OPEN]]
 | 0???H 
 |-
-| [[]]
+| [[IDE_STREAM_CLOSE]]
 | 0???H 
 |-
-| [[]]
+| [[IDE_STREAM_IN]]
+| 0???H 
+|-
+| [[IDE_STREAM_OUT]]
+| 0???H 
+|-
+| [[IDE_STREAM_PTR]]
+| 0???H 
+|-
+| [[IDE_INTERFACE]]
+| 0???H 
+|-
+| [[IDE_INIT]]
 | 0???H 
 |}
-
-
-    
-    
-    
-     
