@@ -24,6 +24,6 @@ doscall
 		AF BC HL IX corrupt
 		All other registers preserved
 
-AFBCDEHL/AF'/BC'/DE'/HL'/IX/IY
-......../.../.../.../.../../.. Same
-......../.../.../.../.../../.. Different
+    AFBCDEHL/AF'/BC'/DE'/HL'/IX/IY
+    ......../.../.../.../.../../.. Same
+    ......../.../.../.../.../../.. Different
