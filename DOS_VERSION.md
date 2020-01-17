@@ -1,19 +1,29 @@
 # DOS VERSION
-0103h (259)
+
+## Description
 
 Get the DOS issue and version numbers.
 
-## ENTRY CONDITIONS
+## Calling convention
+
+doscall
+
+## Entry point
+
+0103h (259)
+
+## Entry conditions
+
 	None
 
-## EXIT CONDITIONS
+## Exit conditions
+
 		D=Issue
 		E=Version (within issue)
 	Always:
 		AF BC HL IX corrupt
 		All other registers preserved
 
-| A | F | B | C | D | E | H | L | A' | F' | B' | C' | D' | E' | H' | L' | IXH | IXL | IYH | IYL | |
-| - | - | - | - | - | - | - | - | -- | -- | -- | -- | -- | -- | -- | -- | --- | --- | --- | --- | --- |
-|   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |     |     |     |     | Changes |
-|   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |     |     |     |     | Same    |
+AFBCDEHL/AF'/BC'/DE'/HL'/IX/IY
+......../.../.../.../.../../.. Same
+......../.../.../.../.../../.. Different
