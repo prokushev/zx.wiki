@@ -20,6 +20,8 @@ doscall
 
 		D=Issue
 		E=Version (within issue)
+		Fc=1 if success
+		Fs=1 if IDEDOS installed
 	Always:
 		AF BC HL IX corrupt
 		All other registers preserved
