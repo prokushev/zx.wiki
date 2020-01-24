@@ -129,7 +129,7 @@
 |-
 | [[DD_SET_RETRY]]
 | 0160H 
-|
+| Done
 |-
 | [[DD_READ_SECTOR]]
 | 0163H 
