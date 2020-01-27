@@ -169,7 +169,7 @@
 |-
 | [[DD_DRIVE_STATUS]]
 | 017EH 
-|
+| Done
 |-
 | [[DD_EQUIPMENT]]
 | 0181H 
