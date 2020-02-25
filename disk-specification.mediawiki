@@ -1,0 +1,16 @@
+= Disk specification =
+
+DB		; Disk type
+DB		; Bits 0...1 Sidedness 0 = Single sided
+		;   1 = Double sided (alternating sides)
+		;   2 = Double sided (successive sides)
+		; Bits 2...6 Reserved (set to 0)
+		; Bit 7 Double track
+DB		; Number of tracks per side
+DB		; Number of sectors per track
+DB		; Log2(sector size) - 7
+DB		; Number of reserved tracks
+DB		; Log2(block size / 128)
+DB		; Number of directory blocks
+DB		; Gap length (read/write)
+DB		; Gap length (format)
