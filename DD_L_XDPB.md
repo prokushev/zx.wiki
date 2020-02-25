@@ -6,7 +6,7 @@ This routine does not affect or consider the freeze flag.
 
 ## ENTRY CONDITIONS
 	IX = Address of destination XDPB
-	HL = Address of source [[disk specification]]
+	HL = Address of source [disk specification]
 
 ## EXIT CONDITIONS
 	If OK:
