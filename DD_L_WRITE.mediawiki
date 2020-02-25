@@ -1,7 +1,7 @@
-# DD L WRITE
+= DD L WRITE =
 0193h (403)
 
-Low level uPD765A write command.
+Low level [[FDC|uPD765A]] write command.
 
 Write data.
 
@@ -31,10 +31,10 @@ Reads results.
 
 Motor must be running.
 
-## ENTRY CONDITIONS
+== ENTRY CONDITIONS ==
 	HL = Address of parameter block
 
-## EXIT CONDITIONS
+== EXIT CONDITIONS ==
 		HL = Address of result buffer in page 7
 	Always:
 		AF BC DE IX corrupt
