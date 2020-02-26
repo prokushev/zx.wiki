@@ -177,7 +177,7 @@
 |-
 | [[DD_ENCODE]]
 | 0184H 
-|
+| Done
 |-
 | [[DD_L_XDPB]]
 | 0187H 
@@ -218,7 +218,12 @@
 | RT_ALERT
 | 0DB20H
 | 2
-| ALERT message routine
+| ALERT message routine address
+|-
+| RT_ENCODE
+| 0E419H
+| 2
+| ENCODE routine address
 |-
 | TM_MTRON
 | 0E428H
