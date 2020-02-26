@@ -105,7 +105,7 @@
 |-
 | [[DOS_SET_MESSAGE]]
 | 014EH
-|
+| Done
 |-
 | [[DOS_REF_XDPB]]
 | 0151H 
@@ -215,6 +215,11 @@
 === System variables ===
 
 {|
+| RT_ALERT
+| 0DB20H
+| 2
+| ALERT message routine
+|-
 | TM_MTRON
 | 0E428H
 | 1
