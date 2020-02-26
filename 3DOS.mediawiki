@@ -213,3 +213,40 @@
 |}
 
 === System variables ===
+
+{|
+| TM_MTRON
+| 0E428H
+| 1
+| время разгона двигателя
+|-
+| TM_MTROFF
+| 0E429H
+| 1
+| время остановки двигателя
+|-
+| TM_WROFF
+| 0E42AH
+| 1
+| write off time
+|-
+| TM_HDSET
+| 0E42BH
+| 1
+| head settle time
+|-
+| TM_STEP
+| 0E42CH
+| 1
+| step rate
+|-
+| RETRY_CNT
+| 0E42DH
+| 1
+| retry count
+|-
+| TIMEOUT
+| 0E600H
+| 1
+| current disk motor timeout
+|}
