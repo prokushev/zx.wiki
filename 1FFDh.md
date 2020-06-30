@@ -1,5 +1,7 @@
 # 1FFDH
 
+  0001 ---- ---- --0-
+
 The +3 uses I/O port 1FFDh for some ROM and RAM switching, floppy disk motor control and parralel port control. The
 bit field for this address is as follows:
 
